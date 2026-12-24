@@ -1,0 +1,50 @@
+# Build output
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.zip
+
+# Qt / IDE local files
+.qtcreator/
+*.pro.user
+*.pro.user.*
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Client local runtime config (prevents committing saved passwords/sessions)
+config/client.json
+
+# Backend local runtime data
+backend/config.json
+backend/*.db
+backend/*.db-*
+backend/uploads/
+backend/*.log
+backend/_test_*.py
+backend/app_restored.py
+
+# Codex/local agent metadata
+.agents/
+.codex/
+.workbuddy/
+*.miora
+
+# Local generated/test artifacts
+*_thumb_test.jpg
+debug/
+release/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

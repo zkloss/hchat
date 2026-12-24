@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QWidget" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1720</width>
+    <height>980</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <layout class="QHBoxLayout" name="horizontalLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QSplitter" name="mainSplitter">
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     <widget class="QWidget" name="appBar">
+      <layout class="QVBoxLayout" name="appBarLayout">
+       <item>
+        <widget class="QPushButton" name="conversationsTab">
+         <property name="text">
+          <string>微信</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="friendsTab">
+         <property name="text">
+          <string>联系人</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="discoverTab">
+         <property name="text">
+          <string>发现</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="settingsTab">
+         <property name="text">
+          <string>我</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="appBarSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="logoutButton">
+         <property name="text">
+          <string>退出登录</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="switchAccountButton">
+         <property name="text">
+          <string>切换账号</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="listPanel">
+      <layout class="QVBoxLayout" name="listLayout">
+       <item>
+        <widget class="QLabel" name="accountLabel">
+         <property name="text">
+          <string>当前登录：</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="searchLayout">
+         <item>
+          <widget class="QLineEdit" name="searchEdit">
+           <property name="placeholderText">
+            <string>搜索</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="addButton">
+           <property name="text">
+            <string>+</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="requestsButton">
+           <property name="text">
+            <string>申请</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QListWidget" name="conversationList"/>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="contentShell">
+      <layout class="QVBoxLayout" name="contentLayout">
+       <item>
+        <widget class="QStackedWidget" name="centerStack">
+         <widget class="QWidget" name="chatPage"/>
+         <widget class="QWidget" name="friendsPage"/>
+         <widget class="QWidget" name="discoverPage"/>
+         <widget class="QWidget" name="mePage">
+          <layout class="QVBoxLayout" name="meLayout">
+           <item>
+            <widget class="QWidget" name="profileCard" native="true">
+             <layout class="QHBoxLayout" name="profileLayout">
+              <item>
+               <widget class="QLabel" name="profileAvatar">
+                <property name="minimumSize">
+                 <size>
+                  <width>72</width>
+                  <height>72</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>72</width>
+                  <height>72</height>
+                 </size>
+                </property>
+                <property name="text">
+                 <string>我</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <layout class="QVBoxLayout" name="profileTextLayout">
+                <item>
+                 <widget class="QLabel" name="profileName">
+                  <property name="text">
+                   <string>当前用户</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="profileHint">
+                  <property name="text">
+                   <string>点击头像编辑资料</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QWidget" name="settingsPlaceholder" native="true"/>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
